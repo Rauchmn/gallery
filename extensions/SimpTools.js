@@ -61,7 +61,7 @@ class SimpTools {
       return Math.random();
   } castToNum(args) {
       return args.BOOL;
-  } getDevicePixelRatio() {
+  } getDeviceAspectRatio() {
       return window.screen.width / window.screen.height;
   }
 }
