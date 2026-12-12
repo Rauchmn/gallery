@@ -1,5 +1,4 @@
 (function(Scratch) {
-  'use strict';
 
   if (!Scratch.extensions.unsandboxed) {
     throw new Error('This Eval Extension must run unsandboxed');
