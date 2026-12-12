@@ -60,7 +60,7 @@ class SimpTools {
   } mathrand(){
       return Math.random();
   } castToNum(args) {
-      return Scratch.Cast.toReporter(args.BOOL);
+      return Scratch.Cast.toNumber(args.BOOL);
   } getDeviceAspectRatio() {
       return window.screen.width / window.screen.height;
   }
