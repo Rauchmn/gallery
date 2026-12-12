@@ -20,7 +20,6 @@
                 type: Scratch.ArgumentType.STRING
               }
             }
-            allowDropAnywhere: true
           }
         ]
       };
