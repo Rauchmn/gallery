@@ -40,16 +40,6 @@ class SimpTools {
             }
         },
         {
-            opcode: 'alert',
-            blockType: Scratch.BlockType.COMMAND,
-            text: 'alert [text]',
-            arguments: {
-                text: {
-                    type: Scratch.ArgumentType.STRING
-                }
-            }
-        },
-        {
             opcode: 'getDevicePixelRatio',
             blockType: Scratch.BlockType.REPORTER,
             text: 'get device pixel ratio'
