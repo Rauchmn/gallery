@@ -40,9 +40,9 @@ class SimpTools {
             }
         },
         {
-            opcode: 'getDevicePixelRatio',
+            opcode: 'getDeviceAspectRatio',
             blockType: Scratch.BlockType.REPORTER,
-            text: 'get device pixel ratio'
+            text: 'get device aspect ratio'
         }
             
         ]
@@ -60,9 +60,7 @@ class SimpTools {
   } mathrand(){
       return Math.random();
   } castToNum(args) {
-      return args.BOOL + 0;
-  } alert(args) {
-      alert(args.text);
+      return args.BOOL;
   } getDevicePixelRatio() {
       return window.screen.width / window.screen.height;
   }
