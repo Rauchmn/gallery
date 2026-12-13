@@ -18,7 +18,7 @@ class SimpTools {
           }
         },
         {
-            opcode: 'rand',
+            opcode: 'Boolrand',
             blockType: Scratch.BlockType.BOOLEAN,
             text: 'random',
             disableMonitor: true
@@ -55,8 +55,8 @@ class SimpTools {
     } else {
         return args.TWO;
     }
-  } rand(){
-      return Math.random() > 0.5;
+  } Boolrand(){
+      return Math.random() >= 0.5;
   } mathrand(){
       return Math.random();
   } castToNum(args) {
