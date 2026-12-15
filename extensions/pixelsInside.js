@@ -1,19 +1,25 @@
 class pixelsInside {
   getInfo() {
     return {
-      id: 'pixelsInsideScreen',
-      name: 'Pixels inside screen',
+      id: 'pixelsInside',
+      name: 'Pixels inside things',
       blocks: [
         {
-          opcode: 'get',
+          opcode: 'getWindow',
+          blockType: Scratch.BlockType.REPORTER,
+          text: 'get pixels inside window'
+        },
+        {
+          opcode: 'getScreen',
           blockType: Scratch.BlockType.REPORTER,
           text: 'get pixels inside screen'
         }
       ]
     };
   }
-  // It may go to infinity at anytime.
-  get() {
+  getWindow() {
+    return window.inner.width * window.inner.height;
+  } getScreen() {
     return window.screen.width * window.screen.height;
   }
 }
