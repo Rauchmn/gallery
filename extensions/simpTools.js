@@ -43,6 +43,11 @@ class SimpTools {
             opcode: 'getDeviceAspectRatio',
             blockType: Scratch.BlockType.REPORTER,
             text: 'get device aspect ratio'
+        },
+        {
+          opcode: 'getWindowAspectRatio',
+          blockType: Scratch.BlockType.REPORTER,
+          text: 'get window aspect ratio'
         }
             
         ]
@@ -63,6 +68,8 @@ class SimpTools {
       return Scratch.Cast.toNumber(args.BOOL);
   } getDeviceAspectRatio() {
       return window.screen.width / window.screen.height;
+  } getWindowAspectRatio() {
+    return window.innerWidth / window.innerHeight
   }
 }
 Scratch.extensions.register(new SimpTools());
