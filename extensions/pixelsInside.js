@@ -18,7 +18,7 @@ class pixelsInside {
     };
   }
   getWindow() {
-    return window.inner.width * window.inner.height;
+    return window.innerWidth * window.innerHeight;
   } getScreen() {
     return window.screen.width * window.screen.height;
   }
