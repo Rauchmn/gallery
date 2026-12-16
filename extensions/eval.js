@@ -2,7 +2,7 @@
   'use strict';
 
   if (!Scratch.extensions.unsandboxed) {
-    throw new Error('This Custom JavaScript must run unsandboxed');
+    throw new Error('This Extension must run unsandboxed!');
   }
 
   class evalExt {
@@ -13,7 +13,7 @@
         blocks: [
             {
                 blockType: Scratch.BlockType.LABEL,
-                text: '⚠️ This extension is unsandboxed. It may run custom JavaScript. ⚠️'
+                text: '⚠️ This extension is unsandboxed. ⚠️'
             },
           {
             opcode: 'eval',
