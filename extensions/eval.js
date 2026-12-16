@@ -9,11 +9,11 @@
     getInfo() {
       return {
         id: 'eval',
-        name: 'Custom JavaScript',
+        name: 'Eval',
         blocks: [
             {
                 blockType: Scratch.BlockType.LABEL,
-                text: '⚠️ This extension is unsandboxed. /n It may run Custom JavaScript. ⚠️'
+                text: '⚠️ This extension is unsandboxed. It may run custom JavaScript. ⚠️'
             },
           {
             opcode: 'eval',
