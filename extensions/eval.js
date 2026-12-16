@@ -13,7 +13,7 @@
         blocks: [
             {
                 blockType: Scratch.BlockType.LABEL,
-                text: '⚠️ This extension is unsandboxed.  ⚠️'
+                text: '⚠️ This extension is unsandboxed. /n It may run Custom JavaScript. ⚠️'
             },
           {
             opcode: 'eval',
