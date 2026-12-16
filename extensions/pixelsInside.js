@@ -2,7 +2,7 @@ class pixelsInside {
   getInfo() {
     return {
       id: 'pixelsInside',
-      name: 'Pixels inside things',
+      name: 'Pixels inside Things',
       blocks: [
         {
           opcode: 'getWindow',
