@@ -31,7 +31,7 @@
       };
     }
     eval(args) {
-      try { return(eval(args.JS));} catch {return 'Invalid Syntax';}
+      try { return(eval(args.JS));} catch {return error;}
     }
   }
   Scratch.extensions.register(new evalExt());
