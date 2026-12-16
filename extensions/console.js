@@ -5,7 +5,7 @@ class consoleExt {
       name: 'Console',
       blocks: [
         {
-          opcode: 'hello',
+          opcode: 'log',
           blockType: Scratch.BlockType.COMMAND,
           text: 'console.log([LOG])',
           arguments: {
@@ -18,7 +18,7 @@ class consoleExt {
     };
   }
 
-  hello(args) {
+  log(args) {
     console.log(args.LOG);
   }
 }
