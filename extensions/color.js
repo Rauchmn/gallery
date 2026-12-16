@@ -2,12 +2,12 @@ class colorhex {
   getInfo() {
     return {
       id: 'colorHex',
-      name: 'Color Hex',
+      name: 'Color',
       blocks: [
         {
-          opcode: 'GetcolorHex',
+          opcode: 'getColor',
           blockType: Scratch.BlockType.REPORTER,
-          text: 'get [color] hex',
+          text: 'get [color]',
           arguments: {
               color: {
                   type: Scratch.ArgumentType.COLOR
@@ -18,7 +18,7 @@ class colorhex {
     };
   }
 
-  GetcolorHex(args) {
+  getColor(args) {
     return args.color;
   }
 }
