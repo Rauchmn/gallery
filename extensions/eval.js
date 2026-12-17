@@ -11,7 +11,7 @@
         id: 'eval',
         name: 'Eval',
         color1: '#F7DF1E',
-        color2: '#000000',
+        color3: '#000000',
         blocks: [
             {
                 blockType: Scratch.BlockType.LABEL,
