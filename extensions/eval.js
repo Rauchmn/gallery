@@ -43,7 +43,7 @@
     eval(args) {
       try {return(eval(args.JS));} catch {return 'Invalid syntax';}
     } isCorrect(args) {
-      try {eval(args.JS); return 'true'} catch {return 'false'}
+      try {eval(args.JS); return 'true';} catch {return 'false';}
     }
   }
   Scratch.extensions.register(new evalExt());
