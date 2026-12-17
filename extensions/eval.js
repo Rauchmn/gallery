@@ -9,9 +9,7 @@
     getInfo() {
       return {
         id: 'eval',
-        name: 'Eval',
-        color1: '#F7DF1E',
-        color3: '#000000',
+        name: 'Eval Extension',
         blocks: [
             {
                 blockType: Scratch.BlockType.LABEL,
@@ -20,7 +18,7 @@
           {
             opcode: 'eval',
             blockType: Scratch.BlockType.REPORTER,
-            text: 'eval([JS])',
+            text: 'eval( [JS] )',
             allowDropAnywhere: true,
             arguments: {
                 JS: {
@@ -32,7 +30,7 @@
           {
             opcode: 'isCorrect',
             blockType: Scratch.BlockType.BOOLEAN,
-            text: 'is[JS]correct?',
+            text: 'is( [JS] )correct?',
             arguments: {
         JS: {
           type: Scratch.ArgumentType.STRING
