@@ -1,7 +1,7 @@
-class colorhex {
+class colorExt {
   getInfo() {
     return {
-      id: 'colorHex',
+      id: 'colorExt',
       name: 'Color',
       blocks: [
         {
@@ -13,6 +13,11 @@ class colorhex {
                   type: Scratch.ArgumentType.COLOR
             }
           }
+        },
+        {
+          opcode: 'RGB'
+          blockType: Scratch.BlockType.REPORTER,
+          text: 'get RGB'
         }
       ]
     };
@@ -20,7 +25,9 @@ class colorhex {
 
   getColor(args) {
     return args.color;
+  } RGB() {
+    return '[#FF0000,#00FF00,#0000FF]'
   }
 }
 
-Scratch.extensions.register(new colorhex());
+Scratch.extensions.register(new colorExt());
