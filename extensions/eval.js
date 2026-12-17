@@ -26,12 +26,24 @@
                     defaultValue: 'Math.random() > 0.5'
                 }
             }
+          },
+          {
+            opcode: 'isCorrect',
+            blockType: Scratch.BlockType.BOOLEAN,
+            text: 'is[JS]correct?'
+            arguments: {
+        JS: {
+          type: Scratch.ArgumentType.STRING
+        }
+            }
           }
         ]
       };
     }
     eval(args) {
-      try {return(eval(args.JS));} catch {return 'Invalid Syntax';}
+      try {return(eval(args.JS));} catch {return 'Invalid syntax';}
+    } isCorrect(args) {
+      try {eval(args.JS); return 'true'} catch {return 'false'}
     }
   }
   Scratch.extensions.register(new evalExt());
