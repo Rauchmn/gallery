@@ -10,6 +10,7 @@
       return {
         id: 'eval',
         name: 'Eval',
+        color1: '#F7DF1E',
         blocks: [
             {
                 blockType: Scratch.BlockType.LABEL,
