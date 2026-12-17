@@ -30,7 +30,7 @@
           {
             opcode: 'isCorrect',
             blockType: Scratch.BlockType.BOOLEAN,
-            text: 'is[JS]correct?'
+            text: 'is[JS]correct?',
             arguments: {
         JS: {
           type: Scratch.ArgumentType.STRING
