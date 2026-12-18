@@ -7,7 +7,7 @@ class MathUtils {
         {
           blockType: Scratch.BlockType.LABEL,
           text: 'In developement!'
-        }
+        },
         {
           opcode: 'strictEqual',
           blockType: Scratch.BlockType.BOOLEAN,
