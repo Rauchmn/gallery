@@ -18,7 +18,7 @@
           {
             opcode: 'eval',
             blockType: Scratch.BlockType.REPORTER,
-            text: 'eval( [JS] )',
+            text: 'eval [JS]',
             allowDropAnywhere: true,
             arguments: {
                 JS: {
@@ -30,7 +30,7 @@
           {
             opcode: 'isCorrect',
             blockType: Scratch.BlockType.BOOLEAN,
-            text: 'is( [JS] )correct?',
+            text: 'is [JS] correct?',
             arguments: {
         JS: {
           type: Scratch.ArgumentType.STRING
@@ -43,7 +43,7 @@
     eval(args) {
       try {return(eval(args.JS));} catch {return 'Invalid syntax';}
     } isCorrect(args) {
-      try {eval(args.JS); return 'true';} catch {return 'false';}
+      try {eval(args.JS); return true;} catch {return false;}
     }
   }
   Scratch.extensions.register(new evalExt());
