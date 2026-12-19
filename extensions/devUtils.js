@@ -1,8 +1,8 @@
-class MathUtils {
+class devUtils {
   getInfo() {
     return {
-      id: 'MathUtils',
-      name: 'Math Utilities',
+      id: 'devUtils',
+      name: 'Dev Utilities',
       blocks: [
         {
           blockType: Scratch.BlockType.LABEL,
@@ -33,6 +33,11 @@ class MathUtils {
                 type: Scratch.ArgumentType.STRING  
               }
           }
+        },
+        {
+          opcode: 'dateNow',
+          blockType: Scratch.BlockType.REPORTER,
+          text: 'Date.now()'
         }
       ]
     };
@@ -42,7 +47,9 @@ class MathUtils {
     return args.x === args.y;
   } looseEqual(args) {
       return args.x == args.y
+  } dateNow() {
+    Date.now()
   }
 }
 
-Scratch.extensions.register(new MathUtils());
+Scratch.extensions.register(new devUtils());
