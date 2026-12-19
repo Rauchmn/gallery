@@ -46,9 +46,9 @@ class devUtils {
   strictEqual(args) {
     return args.x === args.y;
   } looseEqual(args) {
-      return args.x == args.y
+      return args.x == args.y;
   } dateNow() {
-    Date.now()
+    return Date.now();
   }
 }
 
