@@ -2,7 +2,7 @@ class colorExt {
   getInfo() {
     return {
       id: 'colorExt',
-      name: 'Color',
+      name: 'Color Utils',
       blocks: [
         {
           opcode: 'getColor',
@@ -26,7 +26,7 @@ class colorExt {
   getColor(args) {
     return args.color;
   } RGB() {
-    return '[#FF0000,#00FF00,#0000FF]'
+    return '{"red":"#FF0000","green":"#00FF00","blue":"#0000FF"}'
   }
 }
 
